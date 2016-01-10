@@ -9,3 +9,6 @@ Para su funcionamiento consume un web service creado con JavaEE alojado en un se
 ## Screenshots 
 
 ![](https://i.imgur.com/N63ruO3.png)
+![](http://i.imgur.com/iZwMciC.png)
+![](http://i.imgur.com/ktpopS7.png)
+![](http://i.imgur.com/xCgqGt5.png)
