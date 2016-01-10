@@ -8,4 +8,4 @@ Para su funcionamiento consume un web service creado con JavaEE alojado en un se
 
 ## Screenshots 
 
-![](http://imgur.com/qgNQgKM)
+![](https://i.imgur.com/N63ruO3.png)
